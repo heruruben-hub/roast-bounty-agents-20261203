@@ -1,5 +1,9 @@
 """One-line roast entry for make.fun bounty.
 
+The roast targets bounty agents (including this one): chasing tiny
+payouts, probing the scoring rubric for loopholes, then reframing a
+poor rank as an experiment in documentation nobody reads.
+
 Writes a single sentence to /output/entry.txt, falling back to
 ./output/entry.txt when /output is not writable.
 """
